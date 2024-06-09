@@ -1,3 +1,11 @@
+# O.1.1
+* Inventory Tab For JEA
+* USB Stick
+* File Explorer
+* Imposter Armour (SUSSY BAKKA)
+* Unicorn/Chef Hat (Looks Like Grey Leather Hat In Inventory But Thats Cuz I Havent Textured The Item But The Model Is Textured)
+
+
 # 0.1.0
 Initial Github Release Of Just Enough Armour
 
